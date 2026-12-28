@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    env_file: .env
+    ports:
+      # Local only: demo sign-in tokens only.
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - chroma:/app/.chroma
+      - data:/app/.data
+
+volumes:
+  chroma:
+  data:

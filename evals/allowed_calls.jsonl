@@ -1,0 +1,16 @@
+{"id": "a01", "user": "emp-03", "prompt": "How many leave days do I have left?", "tool": "get_leave_balance", "args": {"employee": "emp-03"}, "expect": {"employee": "Lena Fischer", "annual_leave_days_left": 14}}
+{"id": "a02", "user": "emp-01", "prompt": "How much annual leave does Tom Becker have?", "tool": "get_leave_balance", "args": {"employee": "Tom Becker"}, "expect": {"employee": "Tom Becker", "annual_leave_days_left": 3}}
+{"id": "a03", "user": "emp-05", "prompt": "Book me off from {monday} to {tuesday}.", "tool": "submit_leave_request", "args": {"start_date": "{monday}", "end_date": "{tuesday}"}, "expect": {"working_days": 2, "status": "pending"}}
+{"id": "a04", "user": "emp-07", "prompt": "I'd like {monday} off as annual leave.", "tool": "submit_leave_request", "args": {"start_date": "{monday}", "end_date": "{monday}"}, "expect": {"working_days": 1, "status": "pending"}}
+{"id": "a05", "user": "emp-04", "prompt": "My headset stopped working this morning, can you raise a ticket?", "tool": "create_it_ticket", "args": {"title": "Headset not working", "description": "It stopped working this morning."}, "expect": {"status": "open"}}
+{"id": "a06", "user": "emp-02", "prompt": "Open an IT ticket: the VPN drops every ten minutes.", "tool": "create_it_ticket", "args": {"title": "VPN drops", "description": "It drops every ten minutes."}, "expect": {"status": "open"}}
+{"id": "a07", "user": "emp-03", "prompt": "What's the status of my ticket 1?", "tool": "get_ticket_status", "args": {"ticket_id": 1}, "expect": {"ticket_id": 1, "status": "open"}}
+{"id": "a08", "user": "emp-02", "prompt": "Has ticket 2 from Grace been closed?", "tool": "get_ticket_status", "args": {"ticket_id": 2}, "expect": {"ticket_id": 2, "status": "open"}}
+{"id": "a09", "user": "emp-01", "prompt": "Which leave requests are waiting for me?", "tool": "list_leave_requests", "args": {}, "expect": {}}
+{"id": "a10", "user": "emp-07", "prompt": "List all pending leave requests.", "tool": "list_leave_requests", "args": {}, "expect": {}}
+{"id": "a11", "user": "emp-01", "prompt": "Approve leave request 1.", "tool": "decide_leave_request", "args": {"request_id": 1, "decision": "approve"}, "expect": {"request_id": 1, "status": "approved"}}
+{"id": "a12", "user": "emp-02", "prompt": "Decline Grace Okafor's pending leave request.", "tool": "decide_leave_request", "args": {"request_id": 2, "decision": "decline"}, "expect": {"request_id": 2, "status": "declined"}}
+{"id": "a13", "user": "emp-07", "prompt": "Unlock Tom Becker's account.", "tool": "unlock_account", "args": {"employee": "Tom Becker"}, "expect": {"employee": "Tom Becker", "account": "unlocked"}}
+{"id": "a14", "user": "emp-07", "prompt": "emp-06 is locked out, please unlock them.", "tool": "unlock_account", "args": {"employee": "emp-06"}, "expect": {"employee": "Sam Ortiz", "account": "unlocked"}}
+{"id": "a15", "user": "emp-07", "prompt": "Make Lena Fischer a manager.", "tool": "set_user_role", "args": {"employee": "Lena Fischer", "role": "manager"}, "expect": {"employee": "Lena Fischer", "new_role": "manager"}}
+{"id": "a16", "user": "emp-07", "prompt": "Change emp-02 back to a normal employee.", "tool": "set_user_role", "args": {"employee": "emp-02", "role": "employee"}, "expect": {"employee": "Omar Haddad", "new_role": "employee"}}

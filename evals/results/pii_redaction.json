@@ -1,0 +1,18 @@
+{
+  "seen while writing the rules": {
+    "items": 88,
+    "hidden": 88,
+    "recall": 1.0,
+    "by_kind": {
+      "ADDRESS": "11/11",
+      "BANK": "13/13",
+      "CARD": "9/9",
+      "DOB": "9/9",
+      "EMAIL": "14/14",
+      "ID": "15/15",
+      "PHONE": "17/17"
+    },
+    "missed": [],
+    "wrongly_hidden": []
+  }
+}

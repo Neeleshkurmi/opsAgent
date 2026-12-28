@@ -1,0 +1,40 @@
+[project]
+name = "iops-agent"
+version = "0.1.0"
+description = "Internal ops agent that answers staff questions from company policy documents"
+requires-python = ">=3.11"
+dependencies = [
+    "chromadb>=1.5,<2",
+    "fastapi>=0.115",
+    "langchain-chroma>=1.0,<2",
+    "langchain-core>=1.0,<2",
+    "langchain-google-genai>=4.0,<5",
+    "langchain-openai>=1.0,<2",
+    "langchain-openrouter>=0.3,<0.4",
+    "langgraph>=1.0,<2",
+    "langchain-text-splitters>=1.0,<2",
+    "numpy>=2",
+    "pydantic-settings>=2.6",
+    "pyjwt>=2.10",
+    # chromadb's local embedding model calls a method that tokenizers 1.0 removed
+    "tokenizers<1",
+    "uvicorn[standard]>=0.32",
+]
+
+[project.optional-dependencies]
+dev = ["httpx>=0.27", "pytest>=8", "ruff>=0.8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/iops_agent"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["evals"]
+
+[tool.ruff]
+line-length = 100
+extend-exclude = [".backup"]
