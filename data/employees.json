@@ -1,0 +1,9 @@
+[
+  {"id": "emp-01", "name": "Maya Collins", "role": "manager", "manager_id": "emp-07", "annual_leave": 18, "sick_leave": 12},
+  {"id": "emp-02", "name": "Omar Haddad", "role": "manager", "manager_id": "emp-07", "annual_leave": 9, "sick_leave": 10},
+  {"id": "emp-03", "name": "Lena Fischer", "role": "employee", "manager_id": "emp-01", "annual_leave": 14, "sick_leave": 11},
+  {"id": "emp-04", "name": "Tom Becker", "role": "employee", "manager_id": "emp-01", "annual_leave": 3, "sick_leave": 12},
+  {"id": "emp-05", "name": "Grace Okafor", "role": "employee", "manager_id": "emp-02", "annual_leave": 21, "sick_leave": 7},
+  {"id": "emp-06", "name": "Sam Ortiz", "role": "employee", "manager_id": "emp-02", "annual_leave": 12, "sick_leave": 12},
+  {"id": "emp-07", "name": "Ines Duarte", "role": "admin", "manager_id": null, "annual_leave": 16, "sick_leave": 12}
+]

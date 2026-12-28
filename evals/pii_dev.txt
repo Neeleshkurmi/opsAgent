@@ -1,0 +1,14 @@
+Write to [[EMAIL|anna.lee@example.com]] about it.
+Her cell is [[PHONE|(303) 555-0119]].
+Call [[PHONE|+61 2 5550 1234]] after lunch.
+Charged to [[CARD|4111-1111-1111-1111]].
+IBAN: [[BANK|CH93 0076 2011 6238 5295 7]].
+Account number [[BANK|87654321]] was updated.
+SSN [[ID|123-45-6789]] is on the form.
+Passport no. [[ID|K7654321]].
+Date of birth: [[DOB|12 May 1987]].
+Born on [[DOB|1983-02-17]].
+Deliver to [[ADDRESS|350 Fifth Avenue, New York, NY 10118]].
+Her address is [[ADDRESS|7 Mill Lane, Oxford OX1 2AB]].
+Ticket 55512 was closed on 2026-05-12.
+Order 100200300 costs $4,500.

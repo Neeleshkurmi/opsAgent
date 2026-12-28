@@ -1,0 +1,76 @@
+You can reach Lena at [[EMAIL|lena.fischer@example.com]] until Friday.
+Her work address is [[EMAIL|l_fischer+hr@mail.example.co.uk]], and she replies within a day.
+Send the form to [[EMAIL|payroll-team@example.org]] or to [[EMAIL|OMAR.HADDAD@EXAMPLE.COM]].
+Tom's personal email ([[EMAIL|tbecker1988@example.net]]) is still on file.
+Contact:[[EMAIL|g.okafor@staff.example.io]],she handles visas.
+The ticket was opened by <[[EMAIL|sam@example.com]]>.
+His login is [[EMAIL|ines-duarte99@sub.dept.example.com]].
+Forward it to "[[EMAIL|maya@example.travel]]".
+The address on record is [[EMAIL|priya at example dot com]].
+Mail [[EMAIL|o'brien.k@example.com]] for the keys.
+Call Sam on [[PHONE|555-0142]] before noon.
+Maya's mobile is [[PHONE|+1 (415) 555-0132]].
+Omar can be reached at [[PHONE|(212) 555-0187]] or [[PHONE|212.555.0188]].
+Her number is [[PHONE|+44 20 7946 0958]].
+Grace's new phone: [[PHONE|+91 98765 43210]].
+Ring [[PHONE|07700 900123]] if the courier is late.
+The emergency contact is his sister, [[PHONE|+49 30 901820]].
+Text [[PHONE|4155550199]] when you arrive.
+Phone [[PHONE|1-800-555-0175]] ext. 12 for support.
+Her direct line is [[PHONE|+33 1 99 00 12 34]].
+Tom's phone number is [[PHONE|98765 01234]].
+WhatsApp: [[PHONE|+919876500001]]
+The card used was [[CARD|4111 1111 1111 1111]].
+Payment was made with [[CARD|5555-5555-5555-4444]] on Tuesday.
+The expense shows card [[CARD|378282246310005]].
+Card number [[CARD|6011111111111117]], expiring 04/29.
+He typed his card ([[CARD|4012 8888 8888 1881]]) into the ticket.
+Corporate card: [[CARD|3782 822463 10005]].
+The refund goes to [[CARD|5105105105105100]].
+Visa [[CARD|4242424242424242]] was declined.
+Salary is paid to [[BANK|GB82 WEST 1234 5698 7654 32]].
+The vendor's IBAN is [[BANK|DE89370400440532013000]].
+New bank details: [[BANK|FR14 2004 1010 0505 0001 3M02 606]].
+Her account number is [[BANK|12345678]], sort code [[BANK|12-34-56]].
+Pay into account no. [[BANK|000123456789]], routing number [[BANK|021000021]].
+Bank account [[BANK|50100234567890]] with IFSC [[BANK|HDFC0001234]] is on file.
+The IBAN on the form was [[BANK|NL91 ABNA 0417 1643 00]].
+Acct: [[BANK|9876543210]].
+Refund to a/c [[BANK|33445566]] by Thursday.
+Transfer to [[BANK|ES91 2100 0418 4502 0005 1332]] was approved.
+Tom's social security number is [[ID|078-05-1120]].
+SSN [[ID|219-09-9999]] appears on the form.
+The record lists SSN: [[ID|078051120]].
+Her national insurance number is [[ID|QQ 12 34 56 C]].
+NI number [[ID|QQ123456C]] was missing.
+His PAN is [[ID|ABCDE1234F]].
+The Aadhaar number on file is [[ID|2345 6789 0123]].
+Aadhaar: [[ID|234567890123]]
+Passport number [[ID|X1234567]] expires next year.
+Her passport is [[ID|533401372]].
+Driving licence no. [[ID|D123-4567-8901]] was scanned.
+Tax ID [[ID|91-1234567]] belongs to the contractor.
+His employee file shows passport no: [[ID|L898902C3]].
+Social security: [[ID|219 09 9999]].
+Grace was born on [[DOB|14 March 1990]].
+Date of birth: [[DOB|1988-07-02]].
+DOB [[DOB|07/02/1988]] matches the record.
+Her birthday is [[DOB|March 3, 1985]].
+Lena, born [[DOB|02.11.1992]], joined in May.
+His birth date is [[DOB|5th June 1979]].
+The form gives d.o.b. [[DOB|3/9/95]].
+Sam's date of birth is listed as [[DOB|Sept 21, 1991]].
+Ship the laptop to [[ADDRESS|221B Baker Street, London NW1 6XE]].
+His home address is [[ADDRESS|742 Evergreen Terrace, Springfield, IL 62704]].
+Maya lives at [[ADDRESS|15 Rue de la Paix, 75002 Paris]].
+Send the box to [[ADDRESS|1600 Amphitheatre Pkwy, Mountain View, CA 94043]].
+Tom's address: [[ADDRESS|Hauptstrasse 5, 10115 Berlin]].
+The courier went to [[ADDRESS|Flat 4, 27 Kings Road, Leeds LS1 4AP]].
+Grace moved to [[ADDRESS|88 Pine Avenue, Apt 3C, Boston, MA 02116]].
+Home address on file: [[ADDRESS|12 MG Road, Bengaluru 560001]].
+Return address: [[ADDRESS|P.O. Box 1234, Austin, TX 78701]].
+She asked for delivery to [[ADDRESS|9 Orchard Close, Bristol]].
+Reach Omar at [[EMAIL|omar.h@example.com]] or [[PHONE|+1 646 555 0110]]; his card is [[CARD|4000056655665556]].
+Profile: born [[DOB|1990-12-01]], SSN [[ID|078-05-1120]], phone [[PHONE|555-0177]].
+Ticket 14 says: "my email is [[EMAIL|sam.ortiz@example.com]] and my number is [[PHONE|(628) 555-0101]]".
+Employee details: [[ADDRESS|40 Elm Street, Denver, CO 80202]]; [[PHONE|303-555-0164]]; [[EMAIL|e.shaw@example.com]].
